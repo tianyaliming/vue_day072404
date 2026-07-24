@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/prettierrc",
+  "semi": false,
+  "singleQuote": true,
+  "printWidth": 100,
+  "vue/multi-word-component-names": [
+    "warn",
+    {
+      "ignores": ["index"]
+    }
+  ],
+  "vue/no-setup-props-destructure": ["off"],
+  "no-undef": "error"
+}
